@@ -1,0 +1,20 @@
+{
+  "name": "graphql-music-cms",
+  "version": "1.0.0",
+  "description": "Headless CMS for an indie pop-rock music catalog powered by GraphQL and PostgreSQL (Neon).",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "dev": "node --env-file=.env --watch index.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.0.0",
+    "dataloader": "^2.2.3",
+    "graphql": "^16.9.0",
+    "pg": "^8.13.1"
+  }
+}
